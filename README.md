@@ -184,6 +184,122 @@ University of Benin, Nigeria.
 
 *Building beyond conventional boundaries. Engineering ideas into experiences.*
 
-<p align="center">
-  <img src="[github-contribution-grid-snake.svg](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake Animation" width="100%" />
-</p>
+---
+
+<div align="center">
+
+# SYSTEM ACCESS
+
+### `PROVIDENCE.DEV`
+
+`SOFTWARE ENGINEERING` · `AI SYSTEMS` · `CREATIVE TECHNOLOGY`
+
+[ INITIALIZE PROFILE ]
+
+</div>
+
+<details>
+<summary><strong>01 / Developer Identity — Open Terminal</strong></summary>
+
+```bash
+┌─────────────────────────────────────────────┐
+│           PROVIDENCE.DEV TERMINAL           │
+└─────────────────────────────────────────────┘
+
+$ whoami
+Samuel Providence Idaewor
+
+$ designation
+Software Engineer
+Full-Stack Developer
+Creative Technologist
+
+$ education
+B.Sc. Computer Science
+University of Benin
+
+$ experience
+6+ Years of Development Experience
+
+$ availability
+OPEN TO COLLABORATION
+
+$ system_status
+ALL SYSTEMS OPERATIONAL
+```
+
+</details>
+
+<details>
+<summary><strong>02 / Technical Arsenal — Explore Stack</strong></summary>
+
+| SYSTEM | CAPABILITIES |
+|:---|:---|
+| FRONTEND | React, Next.js, React Native, TypeScript |
+| BACKEND | Node.js, Express.js, PHP, Laravel, Python |
+| DATABASES | MongoDB, MySQL, SQL |
+| ANIMATION | GSAP, Framer Motion, CSS Animations |
+| 3D ENGINEERING | Three.js, WebGL, Blender |
+| ARTIFICIAL INTELLIGENCE | LLMs, Generative AI, AI Integration |
+| GAME DEVELOPMENT | Game Logic, Interactive Applications |
+| CREATIVE DESIGN | Figma, Adobe CC, Digital Illustration |
+
+</details>
+
+<details>
+<summary><strong>03 / Mission Log — Current Interests</strong></summary>
+
+```text
+[01] Building intelligent applications.
+[02] Engineering interactive web experiences.
+[03] Exploring AI and LLM integrations.
+[04] Developing immersive 3D environments.
+[05] Experimenting with browser-based games.
+[06] Creating tools that solve real problems.
+```
+
+</details>
+
+<details>
+<summary><strong>04 / Project Archives — Selected Work</strong></summary>
+
+**UPPERCLASS AI**
+
+AI-powered learning platform with personalized educational experiences.
+
+**COUNTRY FINDER**
+
+Interactive country exploration powered by external APIs.
+
+**ONLINE CODE EDITOR**
+
+Browser-based development environment.
+
+**INTERACTIVE APPLICATIONS**
+
+Experimental software, productivity tools, and browser games.
+
+</details>
+
+<details>
+<summary><strong>05 / Establish Connection — Contact Directory</strong></summary>
+
+| PLATFORM | ACCESS |
+|:---|:---|
+| Portfolio | [Visit Website](https://mynp-skywalkerlones-projects.vercel.app) |
+| LinkedIn | [Connect](https://www.linkedin.com/in/providence-idaewor) |
+| GitHub | [Explore Repositories](https://github.com/Skywalkerlone) |
+
+</details>
+
+<div align="center">
+
+### SYSTEM MESSAGE
+
+`Ideas are the input. Engineering is the process. Innovation is the output.`
+
+**END OF TRANSMISSION**
+
+`© 2026 Samuel Providence Idaewor`
+
+</div>
